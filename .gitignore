@@ -1,0 +1,12 @@
+# the Telegram bot token and chat id
+.env
+
+# the caretaker's identity: real conversations with Keshav, and the only copy
+# of them. Not a build artifact, and not something to publish.
+memory.json
+*.json.tmp
+
+# pre-fix snapshots kept for reference on the box, not history
+*.bak
+*.log
+__pycache__/
